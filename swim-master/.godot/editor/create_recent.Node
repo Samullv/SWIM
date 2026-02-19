@@ -1,0 +1,10 @@
+AudioStreamPlayer
+AnimationPlayer
+Sprite2D
+AudioStreamPlayer2D
+ColorRect
+Label
+TextureButton
+Button
+Control
+Node2D

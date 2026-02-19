@@ -1,0 +1,64 @@
+[gd_scene load_steps=8 format=3 uid="uid://dds4isdy6jo0v"]
+
+[ext_resource type="Script" uid="uid://bfpkfthlskkdb" path="res://Scripts/level.gd" id="1_wqkje"]
+[ext_resource type="Texture2D" uid="uid://bnb3pp4lidnrk" path="res://SpritesS/B1/1.png" id="2_wqkje"]
+[ext_resource type="Texture2D" uid="uid://b8mdm0mdq5kw0" path="res://SpritesS/B1/2.png" id="3_0f350"]
+[ext_resource type="Texture2D" uid="uid://7m2cjb3rlktr" path="res://SpritesS/B1/3.png" id="4_0f350"]
+[ext_resource type="Texture2D" uid="uid://ceq3ggr3e7m5j" path="res://SpritesS/B1/5.png" id="4_8c0lf"]
+[ext_resource type="Texture2D" uid="uid://ditg7anqd02mf" path="res://SpritesS/B1/4.png" id="5_754fn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0f350"]
+size = Vector2(775.25, 20)
+
+[node name="Level" type="ParallaxBackground"]
+script = ExtResource("1_wqkje")
+
+[node name="ParallaxBACK" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.01, 0.01)
+motion_mirroring = Vector2(576, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBACK"]
+texture = ExtResource("2_wqkje")
+centered = false
+
+[node name="ParallaxFISHS" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.03, 0.03)
+motion_mirroring = Vector2(576, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxFISHS"]
+texture = ExtResource("3_0f350")
+centered = false
+
+[node name="ParallaxROCKS" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.5, 0.5)
+motion_mirroring = Vector2(576, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxROCKS"]
+texture = ExtResource("4_0f350")
+centered = false
+
+[node name="ParallaxSAND" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.7, 0.7)
+motion_mirroring = Vector2(576, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxSAND"]
+texture = ExtResource("5_754fn")
+centered = false
+
+[node name="ParallaxROCKS2" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.7, 0.7)
+motion_mirroring = Vector2(576, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxROCKS2"]
+texture = ExtResource("4_8c0lf")
+centered = false
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(182.625, 200)
+shape = SubResource("RectangleShape2D_0f350")
+
+[node name="SwimTimer" type="Timer" parent="."]
+wait_time = 3.0
+one_shot = true

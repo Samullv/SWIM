@@ -1,0 +1,10 @@
+res://Scenes/menu.tscn
+res://Scenes/game_over.tscn
+res://Scenes/main.tscn
+res://Scenes/player.tscn
+res://Scenes/shark.tscn
+res://Scenes/level.tscn
+res://Scripts/player.gd
+res://Scripts/level.gd
+res://Scripts/Statemanager.gd
+res://Scripts/shark.gd

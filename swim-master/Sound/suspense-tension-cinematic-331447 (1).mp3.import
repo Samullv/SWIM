@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bivx6b6qrplqs"
+path="res://.godot/imported/suspense-tension-cinematic-331447 (1).mp3-4898b1c4e0e088044f807ec06a4198f1.mp3str"
+
+[deps]
+
+source_file="res://Sound/suspense-tension-cinematic-331447 (1).mp3"
+dest_files=["res://.godot/imported/suspense-tension-cinematic-331447 (1).mp3-4898b1c4e0e088044f807ec06a4198f1.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

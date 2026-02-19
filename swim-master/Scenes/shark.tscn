@@ -1,0 +1,64 @@
+[gd_scene load_steps=10 format=3 uid="uid://ru7eqnvjywv"]
+
+[ext_resource type="Texture2D" uid="uid://cstqivlu3432e" path="res://SpritesS/hai.png" id="1_03h2o"]
+[ext_resource type="Script" uid="uid://bontafeuxf778" path="res://Scripts/shark.gd" id="1_87kak"]
+[ext_resource type="AudioStream" uid="uid://bc5ga1m2onyv4" path="res://Sound/monster-bite-44538.mp3" id="3_cb72u"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_87kak"]
+atlas = ExtResource("1_03h2o")
+region = Rect2(0, 282, 148, 141)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cb72u"]
+atlas = ExtResource("1_03h2o")
+region = Rect2(148, 282, 148, 141)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6rxyh"]
+atlas = ExtResource("1_03h2o")
+region = Rect2(296, 282, 148, 141)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wyy8k"]
+atlas = ExtResource("1_03h2o")
+region = Rect2(444, 282, 148, 141)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_m247r"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_87kak")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cb72u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6rxyh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wyy8k")
+}],
+"loop": true,
+"name": &"nado",
+"speed": 6.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pba3i"]
+size = Vector2(143, 40.625)
+
+[node name="shark" type="CharacterBody2D"]
+scale = Vector2(1.74557, 2.01164)
+script = ExtResource("1_87kak")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_m247r")
+animation = &"nado"
+frame_progress = 0.886994
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -22)
+shape = SubResource("RectangleShape2D_pba3i")
+
+[node name="ChaseTimer" type="Timer" parent="."]
+wait_time = 3.0
+one_shot = true
+
+[node name="Mordida" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_cb72u")

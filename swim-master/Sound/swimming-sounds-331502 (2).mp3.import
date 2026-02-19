@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b6ebuocc7wpcb"
+path="res://.godot/imported/swimming-sounds-331502 (2).mp3-d3fe2b15a5f2f234fa77b8d91c00766e.mp3str"
+
+[deps]
+
+source_file="res://Sound/swimming-sounds-331502 (2).mp3"
+dest_files=["res://.godot/imported/swimming-sounds-331502 (2).mp3-d3fe2b15a5f2f234fa77b8d91c00766e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
